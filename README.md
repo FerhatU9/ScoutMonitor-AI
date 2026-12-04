@@ -6,6 +6,8 @@
 
 ScoutMonitor AI combines football statistics, historical monitoring, AI-generated scouting reports, factual validation, and human approval in a Python application. It demonstrates a review-first workflow: **the system prepares the analysis; a person decides whether to approve it.**
 
+> **Recovering a lost VS Code folder or `.env`?** Follow the [non-destructive workstation recovery guide](docs/workstation-recovery.md) before creating databases, changing credentials, or running migrations. GitHub contains committed source but not your private `.env` or local PostgreSQL reports.
+
 **Live interactive showcase:** [Explore ScoutMonitor AI](https://ferhatu9.github.io/ScoutMonitor-AI/) — a public fictional-player explorer and comparison website, hosted on GitHub Pages. It does not run the private PostgreSQL, Gemini, or account-based backend. See [Website documentation](docs/website.md).
 
 **Project status:** Local AI scouting dashboard plus a developing FastAPI backend. Organization memberships, restricted watchlists and private scouting notes are implemented, but customer sign-in, tenant-isolated AI reports, hosted deployment, and paid features are not available.
